@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "admin_1",
+      "phone": "779019391",
+      "password": "Ug2530050.011253",
+      "balance": 0,
+      "isAdmin": true,
+      "isSuperAdmin": true,
+      "role": "superadmin",
+      "permissions": [
+        "users",
+        "withdrawals",
+        "deposits",
+        "products",
+        "messages",
+        "settings",
+        "promote",
+        "roles"
+      ],
+      "referralCode": "ADMIN123",
+      "referredBy": null,
+      "totalDeposits": 0,
+      "totalWithdrawn": 0,
+      "vipLevel": 10,
+      "activeRentals": 0,
+      "activeInvestments": 0,
+      "registrationDate": "2026-12-12T12:51:07.971Z",
+      "suspended": false,
+      "suspensionReason": ""
+    }
+  ],
+  "transactions": [],
+  "rentals": [],
+  "investments": [],
+  "messages": [],
+  "supportMessages": [],
+  "referrals": [],
+  "pendingWithdrawals": [],
+  "pendingDeposits": [],
+  "depositHistory": [],
+  "withdrawHistory": [],
+  "products": [],
+  "vipCodes": [],
+  "vipRedemptions": []
+}
